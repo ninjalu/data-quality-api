@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataGuard API - Zero-Config Data Validation for Developers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-100">
+
+    <!-- Header -->
+    <header class="py-6 px-4">
+        <div class="max-w-3xl mx-auto">
+            <span class="text-xl font-bold text-cyan-400">DataGuard</span>
+            <span class="text-gray-500 text-sm ml-2">API</span>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <main class="px-4 py-12">
+        <div class="max-w-3xl mx-auto text-center">
+            <h1 class="text-4xl font-bold mb-4">
+                Data Validation API.<br/>Zero Configuration.
+            </h1>
+            <p class="text-xl text-gray-400 mb-8">
+                Pre-built validation rules for financial transactions and e-commerce data. Schema checks, anomaly detection, and standardization - one API call.
+            </p>
+
+            <!-- Code Example -->
+            <div class="bg-gray-800 rounded-lg p-4 mb-8 text-left font-mono text-sm overflow-x-auto">
+                <pre class="text-gray-300"><span class="text-cyan-400">POST</span> /v1/validate/financial
+
+{
+  "transactions": [
+    {"id": "tx_123", "amount": 99.99, "currency": "USD", ...}
+  ]
+}
+
+<span class="text-green-400">// Response</span>
+{
+  "valid": true,
+  "score": 98,
+  "anomalies": [],
+  "standardized": {...}
+}</pre>
+            </div>
+
+            <!-- Value Props -->
+            <ul class="text-left max-w-md mx-auto mb-8 space-y-3">
+                <li class="flex items-start">
+                    <span class="text-cyan-400 mr-2">→</span>
+                    No configuration - works out of the box for common data types
+                </li>
+                <li class="flex items-start">
+                    <span class="text-cyan-400 mr-2">→</span>
+                    ML-powered anomaly detection catches what rules miss
+                </li>
+                <li class="flex items-start">
+                    <span class="text-cyan-400 mr-2">→</span>
+                    Built for fintech and e-commerce data patterns
+                </li>
+                <li class="flex items-start">
+                    <span class="text-cyan-400 mr-2">→</span>
+                    Skip the Great Expectations setup headache
+                </li>
+            </ul>
+
+            <!-- Email Form -->
+            <form action="https://formspree.io/f/meeeqzrk" method="POST" class="max-w-md mx-auto">
+                <div class="flex gap-2">
+                    <input
+                        type="email"
+                        name="email"
+                        required
+                        placeholder="Enter your email"
+                        class="flex-1 px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 text-white"
+                    >
+                    <button
+                        type="submit"
+                        class="px-6 py-3 bg-cyan-600 text-white font-semibold rounded-lg hover:bg-cyan-700 transition"
+                    >
+                        Get API Access
+                    </button>
+                </div>
+                <p class="text-sm text-gray-500 mt-2">
+                    Join the waitlist for early API access and free tier credits.
+                </p>
+            </form>
+        </div>
+    </main>
+
+    <!-- Problem Section -->
+    <section class="py-12 px-4 bg-gray-800">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-2xl font-bold text-center mb-8">The Data Quality Problem</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="p-4 bg-gray-700 rounded-lg">
+                    <h3 class="font-semibold text-red-400 mb-2">Great Expectations</h3>
+                    <p class="text-gray-400 text-sm">Powerful but takes days to configure. Overkill for common patterns.</p>
+                </div>
+                <div class="p-4 bg-gray-700 rounded-lg">
+                    <h3 class="font-semibold text-red-400 mb-2">Custom Code</h3>
+                    <p class="text-gray-400 text-sm">You've written the same validation code at every company. Why?</p>
+                </div>
+                <div class="p-4 bg-gray-700 rounded-lg">
+                    <h3 class="font-semibold text-red-400 mb-2">Enterprise Tools</h3>
+                    <p class="text-gray-400 text-sm">Talend, Informatica - $50K+/year for features you don't need.</p>
+                </div>
+                <div class="p-4 bg-gray-700 rounded-lg">
+                    <h3 class="font-semibold text-red-400 mb-2">No Validation</h3>
+                    <p class="text-gray-400 text-sm">Bad data hits production. You find out from customers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Verticals -->
+    <section class="py-12 px-4">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-2xl font-bold text-center mb-8">Built for Your Data</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="p-6 bg-gray-800 rounded-lg">
+                    <h3 class="font-semibold text-cyan-400 mb-4">Financial Transactions</h3>
+                    <ul class="text-gray-400 text-sm space-y-2">
+                        <li>• Schema validation (amount, currency, timestamps)</li>
+                        <li>• Anomaly detection (unusual amounts, patterns)</li>
+                        <li>• Duplicate detection</li>
+                        <li>• Account number format validation</li>
+                        <li>• Currency code standardization</li>
+                    </ul>
+                </div>
+                <div class="p-6 bg-gray-800 rounded-lg">
+                    <h3 class="font-semibold text-cyan-400 mb-4">E-commerce Product Data</h3>
+                    <ul class="text-gray-400 text-sm space-y-2">
+                        <li>• Required field validation (SKU, price, inventory)</li>
+                        <li>• Completeness scoring</li>
+                        <li>• Category standardization</li>
+                        <li>• Duplicate product detection</li>
+                        <li>• Price anomaly detection</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-12 px-4 bg-gray-800">
+        <div class="max-w-3xl mx-auto text-center">
+            <p class="text-gray-400 italic">
+                "Every fintech I've worked at, we spend the first month building the same data validation code. This should exist."
+            </p>
+            <p class="text-sm text-gray-500 mt-2">— Data Engineer, Series B Fintech</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-6 px-4 text-center text-gray-500 text-sm">
+        &copy; 2026 DataGuard API. All rights reserved.
+    </footer>
+
+</body>
+</html>
